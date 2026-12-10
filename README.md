@@ -1,12 +1,12 @@
 # 20371830 CMP7005 PRAC1
 
-Hypertension exploratory analysis on a 5,000-patient primary-care extract, plus a matplotlib/seaborn Streamlit dashboard for clinical staff.
+Hypertension analysis (Jupyter) and Streamlit population dashboard for the CMP7005 coursework.
 
-## Run the notebook
+## Notebook
 
-Open `20371830 CMP7005 PRAC1.ipynb` from this directory so `data/` and `src/` sit next to the notebook. All cells should be executed and outputs saved before upload.
+Open `20371830 CMP7005 PRAC1.ipynb` from this folder (with `data/` and `src/` alongside it). Run all cells and save before submission.
 
-## Run the app
+## App
 
 ```powershell
 cd "20371830 CMP7005 PRAC1"
@@ -14,15 +14,13 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app is for **education and population review only**. It does not diagnose or predict hypertension for an individual.
+Educational / population review only — not for individual diagnosis or risk scoring.
 
-## GitHub (Task 5)
+## GitHub
 
-Create a **private** repository named `20371830-CMP7005-PRAC1`, push this folder, and add the URL at the top of the notebook. Invite your marker per module guidance.
+Use a **private** repo `20371830-CMP7005-PRAC1`, push this project, put the URL in the notebook header, and invite your marker.
 
-## Zip for Moodle
+## Moodle zip
 
-Include: notebook, `app.py`, `src/`, `data/hypertension_dataset.csv`, `requirements.txt`, this README.  
-Name the archive: **`20371830 CMP7005 PRAC1.zip`**
-
-See `SUBMISSION_CHECKLIST.md` for PRAC1 and PRES1 steps and `ORIGINALITY_REPORT.md` for similarity checks vs other local work.
+Include: `.ipynb`, `app.py`, `src/`, `data/hypertension_dataset.csv`, `requirements.txt`, this `README.md`.  
+Name: `20371830 CMP7005 PRAC1.zip`
