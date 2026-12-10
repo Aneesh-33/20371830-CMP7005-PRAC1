@@ -12,7 +12,7 @@ Replace every **YOUR_ID** and **YOUR_GITHUB** placeholder before uploading.
 |------|------|
 | Notebook (all cells run) | `YOUR_ID CMP7005 PRAC1.ipynb` |
 | Streamlit app | `app.py` |
-| Shared data code | `src/clinic_data.py`, `src/__init__.py` |
+| Shared data code | `src/io_utils.py`, `src/transforms.py`, `src/stats_helpers.py`, `src/__init__.py` |
 | Dataset | `data/hypertension_dataset.csv` |
 | Dependencies | `requirements.txt` |
 | Run instructions | `README.md` |
@@ -31,7 +31,7 @@ Replace every **YOUR_ID** and **YOUR_GITHUB** placeholder before uploading.
 ### GitHub — suggested commit messages (push in this order)
 
 1. `Add dataset and gitignore for hypertension extract`
-2. `Add clinic_data module with prepare and prevalence helpers`
+2. `Add src modules for extract loading, transforms, and rate tables`
 3. `Add Task 1 research questions and Task 2a data understanding`
 4. `Document preprocessing decisions and BP label handling`
 5. `Add age-sex and lifestyle exploratory charts`

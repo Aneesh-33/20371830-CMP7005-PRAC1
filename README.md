@@ -1,6 +1,6 @@
 # YOUR_ID CMP7005 PRAC1
 
-Hypertension exploratory analysis on a 5,000-patient primary-care extract, plus a Streamlit population browser for clinical staff.
+Hypertension exploratory analysis on a 5,000-patient primary-care extract, plus a matplotlib/seaborn Streamlit dashboard for clinical staff.
 
 **Replace `YOUR_ID` in this folder name, the notebook title, and the GitHub URL before you submit.**
 
