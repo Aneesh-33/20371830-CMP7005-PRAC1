@@ -2,7 +2,7 @@
 
 This project was **refactored** so it is not a clone of `Programming for data analysis chintu\20373681 CMP7005 PRAC1`.
 
-| Area | This project (`YOUR_ID …`) | Other project (`20373681 …`) |
+| Area | This project (`20371830 …`) | Other project (`20373681 …`) |
 |------|---------------------------|------------------------------|
 | Data code | `src/io_utils.py`, `transforms.py`, `stats_helpers.py` | Single `src/clinic_data.py` with `prepare()` |
 | Age grouping | Under 45 … 75+ (5 groups) | 18–39 … 70+ bands |

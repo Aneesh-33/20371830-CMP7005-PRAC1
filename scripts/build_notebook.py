@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
-NOTEBOOK = PROJECT / "YOUR_ID CMP7005 PRAC1.ipynb"
+NOTEBOOK = PROJECT / "20371830 CMP7005 PRAC1.ipynb"
 
 
 def md(text: str) -> dict:
@@ -28,12 +28,12 @@ def code(text: str) -> dict:
 CELLS = [
     md(
         """
-# YOUR_ID — CMP7005 PRAC1
+# 20371830 — CMP7005 PRAC1
 ## Exploring hypertension drivers in a 5,000-patient primary-care extract
 
-**Student ID:** YOUR_ID *(change before submission)*  
+**Student ID:** 20371830  
 **Module:** CMP7005 Programming for Data Analysis  
-**Repository:** add your **private** GitHub URL here and invite the marker.
+**Repository:** https://github.com/YOUR_GITHUB_USERNAME/20371830-CMP7005-PRAC1 *(private — invite marker)*
 
 Companion software: `app.py` (matplotlib/seaborn dashboard). Shared logic lives under `src/` (`read_extract`, `enrich`, `rate_by_category`).
         """
