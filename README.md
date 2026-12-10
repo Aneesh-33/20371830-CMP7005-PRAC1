@@ -18,7 +18,7 @@ Educational / population review only — not for individual diagnosis or risk sc
 
 ## GitHub
 
-Use a **private** repo `20371830-CMP7005-PRAC1`, push this project, put the URL in the notebook header, and invite your marker.
+Private repository: https://github.com/Aneesh-33/20371830-CMP7005-PRAC1 — invite the marker.
 
 ## Moodle zip
 
