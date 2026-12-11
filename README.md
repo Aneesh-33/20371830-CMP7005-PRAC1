@@ -33,3 +33,6 @@ Private repository: https://github.com/Aneesh-33/20371830-CMP7005-PRAC1 — invi
 
 Include: `.ipynb`, `app.py`, `src/`, `data/hypertension_dataset.csv`, `requirements.txt`, this `README.md`.  
 Name: `20371830 CMP7005 PRAC1.zip`
+
+
+Open the app only after the notebook folder is the working directory.
