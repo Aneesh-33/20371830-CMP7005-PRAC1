@@ -13,3 +13,7 @@ venv/
 
 
 *.tmp
+
+# editor swap files
+*.swp
+
