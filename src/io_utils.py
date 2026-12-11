@@ -38,3 +38,4 @@ def read_extract(csv_path: Path | None = None) -> pd.DataFrame:
     if absent:
         raise ValueError(f"Unexpected dataset columns; missing: {absent}")
     return frame
+# The CSV sits in data/ next to the project, not inside src/.
