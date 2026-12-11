@@ -88,3 +88,4 @@ def enrich(frame: pd.DataFrame) -> pd.DataFrame:
         data["Waist_Circumference_cm"] >= 88,
     )
     return data
+# Derived fields stay in original units; nothing is scaled.
