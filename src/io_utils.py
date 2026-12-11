@@ -39,3 +39,6 @@ def read_extract(csv_path: Path | None = None) -> pd.DataFrame:
         raise ValueError(f"Unexpected dataset columns; missing: {absent}")
     return frame
 # The CSV sits in data/ next to the project, not inside src/.
+
+# read_extract checks the expected clinic columns before analysis starts.
+
