@@ -8,3 +8,5 @@ streamlit>=1.32
 # Pin tools used by the notebook and dashboard
 # (versions remain flexible for local installs)
 
+
+# seaborn draws the dashboard heatmaps.
