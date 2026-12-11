@@ -10,3 +10,6 @@ streamlit>=1.32
 
 
 # seaborn draws the dashboard heatmaps.
+
+# seaborn is used for the notebook heatmaps and the Streamlit charts.
+
