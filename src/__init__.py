@@ -23,3 +23,5 @@ __all__ = [
     "missing_profile",
     "rate_by_category",
 ]
+
+# Notebook and app should import from this package only.
