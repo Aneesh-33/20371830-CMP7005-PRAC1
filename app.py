@@ -181,3 +181,5 @@ else:
 st.divider()
 # Disclaimer footer for clinical users
 st.caption("Cross-sectional extract — adjust findings are in the Jupyter notebook (statsmodels / scipy tests).")
+
+# Sidebar filters must use the same age groups as the notebook.
