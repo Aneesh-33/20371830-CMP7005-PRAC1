@@ -17,3 +17,7 @@ venv/
 # editor swap files
 *.swp
 
+
+# local notebook scratch
+.ipynb_checkpoints/
+
