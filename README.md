@@ -43,3 +43,6 @@ Invite the marker to the private repository before the deadline.
 
 Run the notebook and the app from this folder so data and src resolve correctly.
 
+
+Invite the marker to the private GitHub repository before submission.
+
