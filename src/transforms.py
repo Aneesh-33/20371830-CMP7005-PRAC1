@@ -89,3 +89,6 @@ def enrich(frame: pd.DataFrame) -> pd.DataFrame:
     )
     return data
 # Derived fields stay in original units; nothing is scaled.
+
+# enrich adds age groups and display fields without scaling any measure.
+
