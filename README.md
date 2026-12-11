@@ -1,6 +1,8 @@
-# 20371830 CMP7005 PRAC1
+﻿# 20371830 CMP7005 PRAC1
 
 Hypertension analysis (Jupyter) and Streamlit population dashboard for the CMP7005 coursework.
+
+**Student ID:** 20371830
 
 ## Notebook
 
@@ -15,6 +17,13 @@ streamlit run app.py
 ```
 
 Educational / population review only — not for individual diagnosis or risk scoring.
+
+## Project layout
+
+- `20371830 CMP7005 PRAC1.ipynb` — EDA, models, conclusion
+- `app.py` — Streamlit population dashboard
+- `src/` — shared load, transform, and rate helpers
+- `data/hypertension_dataset.csv` — clinic extract
 
 ## GitHub
 
