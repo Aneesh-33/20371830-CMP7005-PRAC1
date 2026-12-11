@@ -95,3 +95,4 @@ def headline_metrics(frame: pd.DataFrame) -> dict[str, float | int]:
         "men": int(frame["Gender"].eq("Male").sum()),
         "alcohol_missing": int(frame["Alcohol_Consumption"].isna().sum()),
     }
+# Intervals are for group rates on the dashboard, not for one patient.
