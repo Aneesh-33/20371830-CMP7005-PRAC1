@@ -179,4 +179,5 @@ else:
         plt.close(fig)
 
 st.divider()
+# Disclaimer footer for clinical users
 st.caption("Cross-sectional extract — adjust findings are in the Jupyter notebook (statsmodels / scipy tests).")
