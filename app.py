@@ -183,3 +183,6 @@ st.divider()
 st.caption("Cross-sectional extract — adjust findings are in the Jupyter notebook (statsmodels / scipy tests).")
 
 # Sidebar filters must use the same age groups as the notebook.
+
+# Sidebar filters must use the same age groups as the notebook.
+
