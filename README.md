@@ -36,3 +36,5 @@ Name: `20371830 CMP7005 PRAC1.zip`
 
 
 Open the app only after the notebook folder is the working directory.
+
+Do not include the .git folder in the Moodle zip.
