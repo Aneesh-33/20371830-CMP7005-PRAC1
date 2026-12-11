@@ -40,3 +40,6 @@ Open the app only after the notebook folder is the working directory.
 Do not include the .git folder in the Moodle zip.
 
 Invite the marker to the private repository before the deadline.
+
+Run the notebook and the app from this folder so data and src resolve correctly.
+
